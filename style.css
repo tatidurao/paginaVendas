@@ -548,8 +548,35 @@ footer {
 .hidden{
     display: none;
 }
+/*Atividade da aula*/
+.whatsapp-fixo{
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 1001;
+    height: 60px;
+    width: 60px;
+    border-radius: 50%;
+    background-color: #25D366;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    text-decoration: none;
+    box-shadow: var(--shadow);
+}
+/*Atividade da aula*/
+.whatsapp-fixo:hover{
+    background-color: #4dd37e;
+}
 
 @media (max-width: 768px) {
+    /*Atividade da aula*/
+    .compra-grid{
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
     .header-content {
         flex-direction: column;
         gap: 1.5rem;
